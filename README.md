@@ -4,21 +4,49 @@
 
 *“The Good Day.” Ancient Egypt’s hottest nightclub. Est. c. 1350 BC. Reopened by popular demand.*
 
-</div>
-
 Club Heru-Nefer is a walkable 3D nightclub in your browser, where scans of real ancient statues dance and the walls are
 carved with real ancient texts that you can translate line by line.
 
 **Get in at [club.brezgis.com](https://club.brezgis.com).**
 
-![Walking onto the lit dance floor, where scans of ancient statues dance under a mirror ball](docs/screenshots/demo.webp)
+<img src="docs/screenshots/demo.webp" alt="Walking onto the lit dance floor, where scans of ancient statues dance under a mirror ball" width="100%">
 
-| | |
-|---|---|
-| ![A line of the Harper’s Song turning from hieroglyphs into English in a spray of gold](docs/screenshots/translate.webp) | ![Dancing round the statue of Kaaper on a floor of coloured lights](docs/screenshots/dance.webp) |
-| Press **E** at a wall, and a line of the Harper’s Song re-carves itself in English. | Press **Q** to dance with a statue, such as Kaaper from the Old Kingdom. |
-| ![Circling Nefertiti as she bobs above her plinth](docs/screenshots/nefertiti.webp) | ![Ordering a beer from Nebet at the bar](docs/screenshots/bar.webp) |
-| Nefertiti floats over the middle of the floor and does the head slide. | Nebet the barkeep takes copper deben and tells you about the beer. |
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/translate.webp" alt="A line of the Harper’s Song turning from hieroglyphs into English in a spray of gold" width="100%">
+
+Press **E** at a wall, and a line of the Harper’s Song re-carves itself in English.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/dance.webp" alt="Dancing round the statue of Kaaper on a floor of coloured lights" width="100%">
+
+Press **Q** to dance with a statue, such as Kaaper from the Old Kingdom.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/nefertiti.webp" alt="Circling Nefertiti as she bobs above her plinth" width="100%">
+
+Nefertiti floats over the middle of the floor and does the head slide.
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<img src="docs/screenshots/bar.webp" alt="Ordering a beer from Nebet at the bar" width="100%">
+
+Nebet the barkeep takes copper deben and tells you about the beer.
+
+</td>
+</tr>
+</table>
 
 This place has *everything*: pharaohs who’ve been sitting down since 2500 BC and are finally ready to get up, a priest
 trapped inside a block, a headless Aphrodite, a floating Nefertiti who is *not* Nefertari, 7,000 jars of red beer, the
