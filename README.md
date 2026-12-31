@@ -1,48 +1,39 @@
 <div align="center">
 
-# 𓉔𓂋𓅱𓇳𓄤𓆑𓂋
-# CLUB HERU-NEFER
+# 𓉔𓂋𓅱𓇳𓄤𓆑𓂋<br>Club Heru-Nefer
 
-### *“The Good Day.” Ancient Egypt’s hottest nightclub. Est. c. 1350 BC. Reopened by popular demand.*
-
-**Real statues. Real inscriptions. Real bad dancing.**
+*“The Good Day.” Ancient Egypt’s hottest nightclub. Est. c. 1350 BC. Reopened by popular demand.*
 
 </div>
 
-![The dance floor: Nefertiti in the middle, Khafre and Khonsu getting down, mirror ball overhead](docs/screenshots/dancefloor.jpg)
+Club Heru-Nefer is a walkable 3D nightclub in your browser, where scans of real ancient statues dance and the walls are
+carved with real ancient texts that you can translate line by line.
 
-Ancient Egypt’s hottest club is **Heru-Nefer**. This place has *everything*: pharaohs who’ve been sitting
-down since 2500 BC and are finally ready to get up, a priest trapped inside a block, a headless Aphrodite, a
-floating Nefertiti who is *not* Nefertari, 7,000 jars of red beer, the oldest song in the world, and a bathroom
-where someone has written Sappho on the stall.
+**Get in at [club.brezgis.com](https://club.brezgis.com).**
 
-Three thousand years of standing perfectly still, and they have *had it*. Tonight the statues dance.
+![Walking onto the lit dance floor, where scans of ancient statues dance under a mirror ball](docs/screenshots/demo.webp)
 
-Club Heru-Nefer is a walkable 3D nightclub that runs in your browser. The statues are **real 3D scans of real
-museum pieces**. The walls are carved with **real ancient texts**, which you can translate line by line: look at
-a line, press **E**, and watch the hieroglyphs dissolve in sparkles and re-carve themselves in English, with the
-transliteration and the Greek alongside. Then go and bother Nefertiti on the dance floor. She has opinions.
+| | |
+|---|---|
+| ![A line of the Harper’s Song turning from hieroglyphs into English in a spray of gold](docs/screenshots/translate.webp) | ![Dancing round the statue of Kaaper on a floor of coloured lights](docs/screenshots/dance.webp) |
+| Press **E** at a wall, and a line of the Harper’s Song re-carves itself in English. | Press **Q** to dance with a statue, such as Kaaper from the Old Kingdom. |
+| ![Circling Nefertiti as she bobs above her plinth](docs/screenshots/nefertiti.webp) | ![Ordering a beer from Nebet at the bar](docs/screenshots/bar.webp) |
+| Nefertiti floats over the middle of the floor and does the head slide. | Nebet the barkeep takes copper deben and tells you about the beer. |
 
-Its name comes from the harpers’ songs: *jr hrw nfr*, “make holiday!” Egyptians carved that into their tombs.
-We carved it over the bar.
+This place has *everything*: pharaohs who’ve been sitting down since 2500 BC and are finally ready to get up, a priest
+trapped inside a block, a headless Aphrodite, a floating Nefertiti who is *not* Nefertari, 7,000 jars of red beer, the
+oldest song in the world, and a bathroom where someone has written Sappho on the stall.
 
----
+Its name comes from the harpers’ songs, *jr hrw nfr*, “make holiday!” Egyptians carved that into their tombs. Here it
+is carved over the bar.
 
 ## Tonight at the club
 
-### 🗿 The dance floor
-Seven scanned statues get down under disco lights, a mirror ball and ceiling lasers. There’s King Khafre with the
-falcon wrapped around his head, Ramesses II, Thutmose III, Khonsu the moon god, Kaaper “the Village Headman”, a
-priest trapped in a block statue doing his best, and a tiny wooden tomb figure blown up to human size. Stone
-has no knees, so they hop, lean, spin and wobble. Press **Q** to dance with any of them. Every so often someone
-wanders off for a drink, and a wallflower gets dragged back on.
+**The dance floor.** Seven scanned statues get down under disco lights. Stone has no knees, so they hop, lean, spin and
+wobble. Press **Q** to dance with any of them.
 
-### 𓂋 The walls talk
-![A line of the Harper's Song re-carving itself in gold with a spray of sparkles](docs/screenshots/translate.jpg)
-
-Every slab has its own low lamp, because carvings read best under **raking light**. That’s how Egyptologists
-photograph them too. Each line is its own carved surface, and translating it wipes the new script across the
-stone, re-carving it frame by frame. On the menu:
+**The walls.** Look at a line of carving and press **E**, and the hieroglyphs dissolve in sparkles and re-carve themselves
+in English. Every slab is lit from the side, because carvings read best under raking light.
 
 - **The Rosetta Stone**: Ptolemy’s cartouche, the one that cracked the code, plus the Greek line where the stone
   announces its own three scripts
@@ -53,21 +44,11 @@ stone, re-carving it frame by frame. On the menu:
 - **The Song of Seikilos**, the oldest complete song on Earth. Translate it and a lyre plays it.
 - **Sappho on the bathroom stall.** Obviously.
 
-![The Rosetta Stone slab mid-translation, Ptolemy's name in Greek capitals](docs/screenshots/rosetta.jpg)
+**Nefertiti.** She floats on a lapis plinth in the middle of the floor, doing the head slide. Ask her about her missing
+left eye, or why she’s in Berlin. Do **not** call her Nefertari. Or do. She has a whole speech ready.
 
-### 👑 Nefertiti
-![Nefertiti explaining, again, that she is not Nefertari](docs/screenshots/nefertiti.jpg)
-
-She floats on a lapis plinth in the middle of the floor, doing the head slide. The bust is the Neues Museum’s
-own scan, in full colour, released in 2019 after a freedom-of-information campaign. Ask her about her missing
-left eye, the sun disk, whether she secretly ruled Egypt as pharaoh (she won’t tell you), or why she’s in Berlin.
-Do **not** call her Nefertari. Or do. She has a whole speech ready.
-
-### 🍺 The bar
-![The bar: back-lit wine jars, the Heru-Nefer sign, regulars on stools](docs/screenshots/bar.jpg)
-
-The barkeep is a servant statue who grinds grain for the afterlife’s bread and beer. She takes **deben**, a weight
-of copper, because coins hadn’t been invented yet. You can order:
+**The bar.** The barkeep is a servant statue who grinds grain for the afterlife’s bread and beer. She takes **deben**, a
+weight of copper, because coins hadn’t been invented yet. Every drink makes the room wobble a bit more.
 
 - barley beer
 - Delta red wine
@@ -76,23 +57,57 @@ of copper, because coins hadn’t been invented yet. You can order:
 - **Sekhmet’s Red**, beer dyed with red ochre. It’s on the house, as long as you promise not to destroy
   humanity.
 
-Every drink makes the room wobble a bit more. King Ay and Queen Tey are on a date at the end of the bar.
-Don’t stare.
+**The girls’ bathroom.** Aphrodite is fixing her hair, two Amarna princesses are gossiping on the counter, and the club
+music comes muffled through the wall.
 
-### 💄 The girls’ bathroom
-![Harsh white light, vanity bulbs, the mirror, Aphrodite fixing her hair](docs/screenshots/bathroom.jpg)
+## Is any of this real?
 
-Bright white light, vanity bulbs, a real mirror, and the club music muffled through the wall. Aphrodite is
-fixing her hair, and two Amarna princesses are gossiping on the counter. A tipsy statue will quote the
-banqueting lady from the tomb of Paheri: *“Give me eighteen cups of wine!”* Someone has written Sappho on the
-stall.
+Yes, and the club is honest about the parts that aren’t.
 
----
+- **The statues are real scans.** There are 23 of them, from Berlin, Copenhagen, Geneva, Wikimedia Commons and
+  the Smithsonian. About half are scans of **plaster casts** (the SMK Royal Cast Collection in Copenhagen), so
+  they’re rendered white. Credits are below and in the game (press **C**).
+- **The texts are real ancient texts.** Every translated line carries a fidelity badge:
+  - ◆ **original**: Greek, quoted as preserved
+  - ◆ **attested**: a standard, attested hieroglyphic spelling
+  - ◇ **reconstructed**: real, attested words, but the sign-by-sign typesetting was done for the club and may differ from a
+    specific monument
+- **The English translations were written for the club**, and stay close to the standard scholarly ones.
+- **The Seikilos melody is a loose approximation.** The club says so.
+- **Nefertiti’s tomb still hasn’t been found.** She would like you to respect her privacy.
 
-## The music
+## Controls
 
-Every track is synthesised live in your browser with WebAudio: no samples and no copyrighted anything. Ask Hapi
-the scribe (he’s DJing) what’s playing, or press **N** to skip.
+| Key | Does |
+|---|---|
+| **W A S D** + mouse | walk & look (**Shift** to hurry) |
+| **E** / click | translate a line into English (and back) · talk · order |
+| **Q** | dance with a statue |
+| **Space** | hop to the beat |
+| **N** | next track |
+| **J** | your papyrus: everything you’ve read |
+| **C** · **M** | credits · mute |
+| **H** | all of the above, in the club |
+
+It needs a mouse and keyboard, and there are no touch controls yet. The club checks your GPU and picks a quality tier,
+and `?quality=low` or `?quality=high` overrides it.
+
+## Run it
+
+It is plain static files with no build step.
+
+```sh
+git clone https://github.com/brezgis/ancient-club.git
+cd ancient-club
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+<details>
+<summary>The music</summary>
+
+Every track is synthesised live in your browser with WebAudio, with no samples. Ask Hapi the scribe (he’s DJing) what’s
+playing, or press **N** to skip.
 
 | Track | Vibe | The story |
 |---|---|---|
@@ -107,59 +122,10 @@ Hapi will tell you himself that most of it is anachronistic. Maqam hijaz and the
 than pharaonic Egypt, and the kick drum is from 1980s Chicago. The sistrum, the finger cymbals, the lyre, and the
 Seikilos tune are the ancient parts.
 
----
+</details>
 
-## Is any of this real?
-
-**Yes, and it’s honest about the parts that aren’t.**
-
-- **The statues are real scans.** There are 23 of them, from Berlin, Copenhagen, Geneva, Wikimedia Commons and
-  the Smithsonian. About half are scans of **plaster casts** (the SMK Royal Cast Collection in Copenhagen), so
-  they’re rendered white. Credits are below and in the game (press **C**).
-- **The texts are real ancient texts.** Every translated line carries a fidelity badge:
-  - ◆ **original**: Greek, quoted as preserved
-  - ◆ **attested**: a standard, attested hieroglyphic spelling
-  - ◇ **reconstructed**: real, attested words, but the sign-by-sign typesetting is ours and may differ from a
-    specific monument
-- **The English translations are ours**, and stay close to the standard scholarly ones.
-- **The Seikilos melody is a loose approximation.** The club says so.
-- **Nefertiti’s tomb still hasn’t been found.** She would like you to respect her privacy.
-
----
-
-## Get in
-
-It’s plain static files with no build step. Clone it and serve it:
-
-```sh
-git clone https://github.com/brezgis/ancient-club
-cd ancient-club
-python3 -m http.server 8000
-# → http://localhost:8000
-```
-
-It works on **GitHub Pages** as is: Settings → Pages → deploy from `main`, root folder. Every path is relative.
-Use a desktop browser (Chrome, Firefox or Safari). It needs a mouse and keyboard; there are no touch controls
-yet.
-
-| Key | Does |
-|---|---|
-| **W A S D** + mouse | walk & look (**Shift** to hurry) |
-| **E** / click | translate a line into English (and back) · talk · order |
-| **Q** | dance with a statue |
-| **Space** | hop to the beat |
-| **N** | next track |
-| **J** | your papyrus: everything you’ve read |
-| **C** · **M** | credits · mute |
-| **H** | all of the above, in the club |
-
-**On a laptop?** The club checks your GPU and picks a quality tier. Apple and Intel GPUs get the light version:
-no shadows, no MSAA, and fewer live lights (both tiers render at up to 1.5× on retina screens, so text stays sharp). Add `?quality=low` or `?quality=high` to the URL to override.
-If frames drop anyway, it steps down on its own.
-
----
-
-## How the sausage is made (the sausage is limestone)
+<details>
+<summary>How the sausage is made (the sausage is limestone)</summary>
 
 - **`src/glyphs.js`**: a tiny hieroglyph typesetter. It takes Manuel-de-Codage-style groups (`O4 D21:G43 N5`) and
   lays signs out in proper quadrats at their natural size, cartouches included. Gardiner codes map to Unicode
@@ -183,15 +149,27 @@ If frames drop anyway, it steps down on its own.
 - **`src/quality.js`**: GPU tiering.
 - **`tools/shot.mjs`**: headless screenshots, used to make everything on this page.
 
-The scans were simplified and meshopt-compressed with `gltfpack`, from 95 MB down to 4.8 MB. The raw and
-full-resolution files aren’t in the repo. They start downloading the moment the page opens, while the walls are
-still being carved. three.js is vendored minified (`vendor/three/*.min.js`, built from the npm package with esbuild).
+The scans were simplified and meshopt-compressed with `gltfpack`, from 95 MB down to 4.8 MB. The raw files aren’t in the
+repo. three.js is vendored in `vendor/three/`.
 
----
+</details>
 
-## Credits
+## Credits and licences
 
-### 3D scans
+**Heads up:** the Nefertiti scan is **CC BY-NC-SA 4.0**, so this project is and must stay **non-commercial**.
+The CC BY-SA scans are shared alike: the simplified versions in `assets/models/` are under the same licenses as
+their sources. `assets/models/manifest.json` has full attribution, accession numbers, and notes for every piece.
+
+- Hieroglyphs: [Noto Sans Egyptian Hieroglyphs](https://fonts.google.com/noto/specimen/Noto+Sans+Egyptian+Hieroglyphs) (SIL OFL)
+- Greek & Latin: [EB Garamond](https://github.com/octaviopardo/EBGaramond12) (SIL OFL)
+- Rendering: [three.js](https://threejs.org) (MIT)
+- Texts: the Rosetta Stone (British Museum EA 24), the harpers’ songs, the offering formula, epithets of Hathor,
+  Alcaeus fr. 332, 346, 366 and 333, the Seikilos epitaph, Sappho fr. 2 and 31, Greek graffiti from the Valley of
+  the Kings, and Papyrus Chester Beatty I
+- The code (everything in `src/`, `tools/`, `index.html`) is MIT-licensed. See [LICENSE](LICENSE).
+
+<details>
+<summary>Every 3D scan, with its source and licence</summary>
 
 | Object | License · source | |
 |---|---|---|
@@ -219,19 +197,7 @@ still being carved. three.js is vendored minified (`vendor/three/*.min.js`, buil
 | Statue of Aphrodite with a dolphin | CC BY-SA 4.0 · Omar El Atabany, Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Statue_of_Aphrodite_with_dolphin,_3D_photogrammetry_scan_(STL).stl) |
 | Kylix (two-handled drinking cup) | CC0 · Smithsonian 3D | [link](https://3d.si.edu) |
 
-**Heads up:** the Nefertiti scan is **CC BY-NC-SA 4.0**, so this project is and must stay **non-commercial**.
-The CC BY-SA scans are shared alike: the simplified versions in `assets/models/` are under the same licenses as
-their sources. `assets/models/manifest.json` has full attribution, accession numbers, and notes for every piece.
-
-### Everything else
-
-- Hieroglyphs: [Noto Sans Egyptian Hieroglyphs](https://fonts.google.com/noto/specimen/Noto+Sans+Egyptian+Hieroglyphs) (SIL OFL)
-- Greek & Latin: [EB Garamond](https://github.com/octaviopardo/EBGaramond12) (SIL OFL)
-- Rendering: [three.js](https://threejs.org) (MIT)
-- Texts: the Rosetta Stone (British Museum EA 24), the harpers’ songs, the offering formula, epithets of Hathor,
-  Alcaeus fr. 332, 346, 366 and 333, the Seikilos epitaph, Sappho fr. 2 and 31, Greek graffiti from the Valley of
-  the Kings, and Papyrus Chester Beatty I
-- The code (everything in `src/`, `tools/`, `index.html`) is MIT-licensed. See [LICENSE](LICENSE).
+</details>
 
 <div align="center">
 
